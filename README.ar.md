@@ -7,7 +7,7 @@
 **قائمة لطور القصة في GTA VI على أجهزة PS5 المكسورة الحماية (جيلبريك)، بالعربية والإنجليزية**
 
 ![Beta](https://img.shields.io/badge/Status-Beta-e08a00?style=for-the-badge)
-![Tested on: PS5 Pro 14.10](https://img.shields.io/badge/Tested%20on-PS5%20Pro%20%C2%B7%2014.10-555555?style=for-the-badge)
+![Tested on: PS5 Pro 14.40](https://img.shields.io/badge/Tested%20on-PS5%20Pro%20%C2%B7%2014.40-555555?style=for-the-badge)
 ![GTA VI on PS5: 01.003.001](https://img.shields.io/badge/GTA%20VI%20%C2%B7%20PS5-01.003.001-7847c8?style=for-the-badge&logo=playstation&logoColor=white)
 ![Languages: English and Arabic](https://img.shields.io/badge/Languages-English%20%2B%20Arabic-238636?style=for-the-badge)
 ![Story mode only](https://img.shields.io/badge/Story%20mode-only-e4167a?style=for-the-badge)
@@ -30,12 +30,12 @@
 
 | الجهاز | إصدار النظام | اللعبة | إصدار اللعبة |
 |---|---|---|---|
-| **PS5 Pro** | **14.10** | GTA VI، النسخة الأصلية (Retail) | **01.003.001** |
+| **PS5 Pro** | **14.40** | GTA VI، النسخة الأصلية (Retail) | **01.003.001** |
 
 تذكر القائمة الأصلية أيضًا دعم `PPSA38500` و`PPSA01547` (كلاهما v03). لم تُجرَّب هذه النسخة على غير ما ورد في الجدول.
 
 
-> **هذه نسخة تجريبية (بيتا).** لم تُجرَّب إلا مع نسخة Retail من GTA VI بإصدار 01.003.001 على PS5 Pro بإصدار النظام 14.10، ولم تُجرَّب على الأجهزة وإصدارات النظام الأخرى.
+> **هذه نسخة تجريبية (بيتا).** لم تُجرَّب إلا مع نسخة Retail من GTA VI بإصدار 01.003.001 على PS5 Pro بإصدار النظام 14.40، ولم تُجرَّب على الأجهزة وإصدارات النظام الأخرى.
 >
 > **مهم:** القائمة لطور القصة دون اتصال فقط. انسخ ملف الحفظ احتياطيًا قبل البدء.
 

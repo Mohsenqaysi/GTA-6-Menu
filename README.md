@@ -7,7 +7,7 @@
 **GTA VI story mode menu for jailbroken PS5, in English and Arabic (العربية)**
 
 ![Beta](https://img.shields.io/badge/Status-Beta-e08a00?style=for-the-badge)
-![Tested on: PS5 Pro 14.10](https://img.shields.io/badge/Tested%20on-PS5%20Pro%20%C2%B7%2014.10-555555?style=for-the-badge)
+![Tested on: PS5 Pro 14.40](https://img.shields.io/badge/Tested%20on-PS5%20Pro%20%C2%B7%2014.40-555555?style=for-the-badge)
 ![GTA VI on PS5: 01.003.001](https://img.shields.io/badge/GTA%20VI%20%C2%B7%20PS5-01.003.001-7847c8?style=for-the-badge&logo=playstation&logoColor=white)
 ![Languages: English and Arabic](https://img.shields.io/badge/Languages-English%20%2B%20Arabic-238636?style=for-the-badge)
 ![Story mode only](https://img.shields.io/badge/Story%20mode-only-e4167a?style=for-the-badge)
@@ -30,13 +30,13 @@ Only tested on:
 
 | Console | Firmware | Game | Game version |
 |---|---|---|---|
-| **PS5 Pro** | **14.10** | GTA VI, retail | **01.003.001** |
+| **PS5 Pro** | **14.40** | GTA VI, retail | **01.003.001** |
 
 The original menu also lists `PPSA38500` and `PPSA01547` (both v03) as supported. Other setups are untested with this version.
 
 
 > [!IMPORTANT]
-> **This is a beta.** It has only been tested with retail GTA VI 01.003.001 on a PS5 Pro on firmware 14.10. Other consoles and firmware versions are untested.
+> **This is a beta.** It has only been tested with retail GTA VI 01.003.001 on a PS5 Pro on firmware 14.40. Other consoles and firmware versions are untested.
 >
 > **Offline story mode only.** Back up your save first.
 
