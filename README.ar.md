@@ -6,6 +6,8 @@
 
 **قائمة لطور القصة في GTA VI على أجهزة PS5 المكسورة الحماية (جيلبريك)، بالعربية والإنجليزية**
 
+![Beta](https://img.shields.io/badge/Status-Beta-e08a00?style=for-the-badge)
+![Tested on: PS5 Pro 14.40](https://img.shields.io/badge/Tested%20on-PS5%20Pro%20%C2%B7%2014.40-555555?style=for-the-badge)
 ![GTA VI on PS5: 01.003.001](https://img.shields.io/badge/GTA%20VI%20%C2%B7%20PS5-01.003.001-7847c8?style=for-the-badge&logo=playstation&logoColor=white)
 ![Languages: English and Arabic](https://img.shields.io/badge/Languages-English%20%2B%20Arabic-238636?style=for-the-badge)
 ![Story mode only](https://img.shields.io/badge/Story%20mode-only-e4167a?style=for-the-badge)
@@ -29,9 +31,11 @@
 | PS5 / PS5 Pro | `PPSA38500` | **01.003.001** |
 | PS5 / PS5 Pro | `PPSA01547` | v03 |
 
-هذه هي الإصدارات التي تدعمها القائمة الأصلية.
+هذه هي الإصدارات التي تدعمها القائمة الأصلية. أما هذه النسخة فلم تُجرَّب إلا على **PS5 Pro بإصدار النظام 14.40**.
 
-> **مهم:** القائمة لطور القصة دون اتصال فقط. انسخ ملف الحفظ احتياطيًا قبل البدء. هذا إصدار مبكر، ولم تُجرَّب كل الخيارات على الجهاز.
+> **هذه نسخة تجريبية (بيتا).** لم تُجرَّب إلا على PS5 Pro بإصدار النظام 14.40، ولم تُجرَّب على الأجهزة وإصدارات النظام الأخرى.
+>
+> **مهم:** القائمة لطور القصة دون اتصال فقط. انسخ ملف الحفظ احتياطيًا قبل البدء.
 
 ## طريقة التشغيل
 
